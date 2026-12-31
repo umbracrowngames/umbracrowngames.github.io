@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidad · Privacy Policy — Umbra Crown Games</title>
+  <meta name="description" content="Política de privacidad oficial de Riftward Siege y aplicaciones publicadas por Umbra Crown Games." />
+  <meta name="theme-color" content="#0b0c0e" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0b0c0e;
+      --surface: #111317;
+      --border: #252421;
+      --border-strong: #3a342a;
+      --text: #ece7dd;
+      --muted: #a29b8e;
+      --gold: #c49a52;
+      --gold-soft: rgba(196, 154, 82, 0.14);
+      --serif: "Cinzel", Georgia, "Times New Roman", serif;
+      --sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: var(--sans);
+      line-height: 1.72;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background: var(--bg);
+    }
+
+    a { color: var(--gold); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      width: 100%;
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      background: rgba(11, 12, 14, 0.94);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+
+    .nav-row {
+      min-height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .back-link {
+      font-family: var(--serif);
+      font-size: 0.9rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--text);
+    }
+
+    .back-link:hover { color: var(--gold); text-decoration: none; }
+
+    .lang-switch {
+      display: inline-flex;
+      border: 1px solid var(--border-strong);
+      border-radius: 3px;
+      overflow: hidden;
+    }
+
+    .lang-switch button {
+      background: transparent;
+      border: 0;
+      color: var(--muted);
+      font-family: var(--sans);
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      padding: 6px 10px;
+      cursor: pointer;
+    }
+
+    .lang-switch button.active {
+      background: var(--gold-soft);
+      color: var(--gold);
+    }
+
+    main {
+      flex: 1;
+      padding: 64px 0 76px;
+    }
+
+    .doc-meta {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      font-family: var(--serif);
+      font-size: clamp(1.8rem, 3.6vw, 2.45rem);
+      font-weight: 600;
+      line-height: 1.2;
+      margin-bottom: 14px;
+    }
+
+    .updated {
+      font-size: 0.88rem;
+      color: var(--muted);
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 34px;
+    }
+
+    h2 {
+      font-family: var(--serif);
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      margin: 34px 0 12px;
+      color: var(--text);
+    }
+
+    p {
+      color: var(--muted);
+      font-size: 0.95rem;
+      margin-bottom: 14px;
+    }
+
+    ul {
+      margin: 0 0 16px 20px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    li { margin-bottom: 8px; }
+
+    strong { color: var(--text); font-weight: 500; }
+
+    .summary-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 22px 24px;
+      margin-bottom: 28px;
+    }
+
+    .summary-box p:last-child { margin-bottom: 0; }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 28px 0;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .footer-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    [data-lang] { display: none; }
+    html[lang="es"] [data-lang="es"] { display: block; }
+    html[lang="en"] [data-lang="en"] { display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container nav-row">
+      <a class="back-link" href="./">← Umbra Crown Games</a>
+      <div class="lang-switch" role="group" aria-label="Idioma / Language">
+        <button type="button" id="btn-es" onclick="setLang('es')">ES</button>
+        <button type="button" id="btn-en" onclick="setLang('en')">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <!-- ESPAÑOL -->
+      <article data-lang="es">
+        <p class="doc-meta">Documento legal · Umbra Crown Games</p>
+        <h1>Política de Privacidad</h1>
+        <p class="updated">Última actualización: 30 de diciembre de 2026 · Aplicación: <strong>Riftward Siege</strong> (<code>com.umbracrowngames.riftwardsiege</code>)</p>
+
+        <div class="summary-box">
+          <p>
+            <strong>Resumen directo:</strong> Riftward Siege no requiere crear cuentas ni recopila directamente tu nombre, correo electrónico o dirección. El progreso de campaña y los ajustes se guardan localmente en tu dispositivo. Los anuncios recompensados opcionales y las compras dentro de la aplicación son gestionados por <strong>Google AdMob</strong> y <strong>Google Play Billing</strong>.
+          </p>
+        </div>
+
+        <h2>1. Responsable</h2>
+        <p>
+          Esta Política de Privacidad aplica a la aplicación móvil <strong>Riftward Siege</strong> y a los demás servicios oficiales publicados por <strong>Umbra Crown Games</strong>. Para cualquier consulta relacionada con privacidad, puedes escribir a <a href="mailto:umbracrowngames@gmail.com">umbracrowngames@gmail.com</a>.
+        </p>
+
+        <h2>2. Datos almacenados localmente en tu dispositivo</h2>
+        <p>
+          Riftward Siege funciona sin registro de cuentas ni servidores propios de perfiles. La siguiente información se guarda únicamente en el almacenamiento local de tu dispositivo Android:
+        </p>
+        <ul>
+          <li>Progreso de campaña, misiones completadas, estrellas, mejoras desbloqueadas y saldo de diamantes.</li>
+          <li>Preferencias de idioma, volumen de música/efectos de sonido y control diario de anuncios recompensados.</li>
+          <li>Registros técnicos locales necesarios para evitar acreditaciones duplicadas de compras válidas.</li>
+        </ul>
+
+        <h2>3. Publicidad opcional (Google AdMob)</h2>
+        <p>
+          Riftward Siege ofrece <strong>anuncios recompensados 100 % opcionales</strong> operados por <strong>Google AdMob</strong> (Google LLC). Al activar o cargar anuncios, Google y sus socios publicitarios pueden recopilar y tratar ciertos datos técnicos conforme a tus opciones de consentimiento y a las leyes de tu región, tales como:
+        </p>
+        <ul>
+          <li>Identificadores de publicidad del dispositivo (como el ID de publicidad de Android).</li>
+          <li>Dirección IP, información básica del dispositivo y país aproximado.</li>
+          <li>Datos de diagnóstico, rendimiento e interacción con el anuncio (prevención de fraude y confirmación de recompensa).</li>
+        </ul>
+        <p>
+          Cuando la normativa regional lo exige (por ejemplo, en el Espacio Económico Europeo o el Reino Unido), se presenta un formulario oficial de consentimiento para gestionar tus preferencias publicitarias. Puedes consultar cómo Google trata estos datos en la <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Política de Privacidad de Google</a> y en <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">Cómo utiliza Google la información de apps asociadas</a>.
+        </p>
+
+        <h2>4. Compras dentro de la aplicación (Google Play Billing)</h2>
+        <p>
+          Riftward Siege ofrece paquetes opcionales de diamantes consumibles procesados íntegramente a través de <strong>Google Play Billing</strong>. Umbra Crown Games <strong>no recibe, procesa ni almacena</strong> datos de tarjetas bancarias ni información financiera personal. El procesamiento de pagos, facturación y reembolsos está sujeto a las condiciones y políticas de privacidad de Google Play.
+        </p>
+
+        <h2>5. Privacidad de menores</h2>
+        <p>
+          Riftward Siege no está dirigido específicamente a menores de 13 años (o la edad mínima de consentimiento digital aplicable en tu jurisdicción) y Umbra Crown Games no recopila intencionadamente datos personales de menores. Si consideras que un menor nos ha enviado información personal por correo electrónico, contáctanos en <a href="mailto:umbracrowngames@gmail.com">umbracrowngames@gmail.com</a> para eliminarla de inmediato.
+        </p>
+
+        <h2>6. Control y eliminación de datos</h2>
+        <ul>
+          <li><strong>Datos locales del juego:</strong> Puedes borrar todo tu progreso y preferencias en cualquier momento eliminando los datos de la app desde los ajustes de Android o desinstalando Riftward Siege.</li>
+          <li><strong>Publicidad y seguimiento:</strong> Puedes restablecer o eliminar el ID de publicidad de tu teléfono desde <em>Ajustes de Android → Google → Anuncios</em>.</li>
+          <li><strong>Comunicaciones por correo:</strong> Si nos escribes a soporte, usaremos tu correo únicamente para responder tu solicitud y podrás pedir su eliminación en cualquier momento.</li>
+        </ul>
+
+        <h2>7. Cambios a esta política</h2>
+        <p>
+          Podemos actualizar esta Política de Privacidad cuando incorporemos nuevas funciones o cambien los requisitos normativos o de Google Play. Cualquier modificación se publicará en esta misma página actualizando la fecha superior.
+        </p>
+      </article>
+
+      <!-- ENGLISH -->
+      <article data-lang="en">
+        <p class="doc-meta">Legal Notice · Umbra Crown Games</p>
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: December 30, 2026 · Application: <strong>Riftward Siege</strong> (<code>com.umbracrowngames.riftwardsiege</code>)</p>
+
+        <div class="summary-box">
+          <p>
+            <strong>Plain-language summary:</strong> Riftward Siege does not require account creation and does not directly collect your name, email address, or physical address. Campaign progress and settings are stored locally on your device. Optional rewarded ads and in-app purchases are handled by <strong>Google AdMob</strong> and <strong>Google Play Billing</strong>.
+          </p>
+        </div>
+
+        <h2>1. Data Controller</h2>
+        <p>
+          This Privacy Policy applies to the mobile application <strong>Riftward Siege</strong> and related services published by <strong>Umbra Crown Games</strong>. For any privacy inquiry, please contact <a href="mailto:umbracrowngames@gmail.com">umbracrowngames@gmail.com</a>.
+        </p>
+
+        <h2>2. Data Stored Locally on Your Device</h2>
+        <p>
+          Riftward Siege operates without player accounts or studio-hosted user databases. The following data is stored exclusively on your Android device's local storage:
+        </p>
+        <ul>
+          <li>Campaign progress, completed missions, stars earned, unlocked upgrades, and diamond balance.</li>
+          <li>Language preferences, audio/SFX volume settings, and daily rewarded-ad availability counters.</li>
+          <li>Local technical records used to prevent duplicate crediting of valid purchases.</li>
+        </ul>
+
+        <h2>3. Optional Advertising (Google AdMob)</h2>
+        <p>
+          Riftward Siege offers <strong>100% optional rewarded video ads</strong> powered by <strong>Google AdMob</strong> (Google LLC). When ads are requested or displayed, Google and its advertising partners may collect and process technical data according to your consent choices and applicable regional laws, including:
+        </p>
+        <ul>
+          <li>Device advertising identifiers (such as the Android Advertising ID).</li>
+          <li>IP address, basic device diagnostics, and coarse location (country/region).</li>
+          <li>Ad performance, fraud-prevention, and reward-completion interaction data.</li>
+        </ul>
+        <p>
+          Where required by law (such as the EEA and the UK), an official consent dialog is shown so you can manage your advertising preferences. Learn more in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">How Google uses data from partner apps</a>.
+        </p>
+
+        <h2>4. In-App Purchases (Google Play Billing)</h2>
+        <p>
+          Riftward Siege offers optional consumable diamond packs processed exclusively through <strong>Google Play Billing</strong>. Umbra Crown Games <strong>does not receive, process, or store</strong> credit card numbers or personal billing details. Payment processing, receipts, and refunds are governed by Google Play's terms and privacy policy.
+        </p>
+
+        <h2>5. Children's Privacy</h2>
+        <p>
+          Riftward Siege is not specifically directed to children under 13 (or the applicable digital consent age in your jurisdiction), and Umbra Crown Games does not knowingly collect personal information from children. If you believe a child has contacted us with personal information via email, please write to <a href="mailto:umbracrowngames@gmail.com">umbracrowngames@gmail.com</a> so we can promptly delete it.
+        </p>
+
+        <h2>6. Your Controls &amp; Data Deletion</h2>
+        <ul>
+          <li><strong>Local game data:</strong> You may delete all progress and settings at any time by clearing app storage in Android settings or uninstalling Riftward Siege.</li>
+          <li><strong>Advertising controls:</strong> You may reset or delete your device Advertising ID under <em>Android Settings → Google → Ads</em>.</li>
+          <li><strong>Support emails:</strong> If you contact us by email, we use your message solely to assist you and you may request its deletion at any time.</li>
+        </ul>
+
+        <h2>7. Changes to This Policy</h2>
+        <p>
+          We may update this Privacy Policy as features evolve or platform and legal requirements change. Updates will be posted on this page with a revised effective date.
+        </p>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <div class="container footer-row">
+      <span>© 2026 Umbra Crown Games</span>
+      <a href="./">umbracrowngames.github.io</a>
+    </div>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      var code = lang === 'en' ? 'en' : 'es';
+      document.documentElement.lang = code;
+      document.getElementById('btn-es').classList.toggle('active', code === 'es');
+      document.getElementById('btn-en').classList.toggle('active', code === 'en');
+      try { localStorage.setItem('ucg_lang', code); } catch (e) {}
+    }
+
+    (function initLang() {
+      var saved = null;
+      try { saved = localStorage.getItem('ucg_lang'); } catch (e) {}
+      if (saved === 'es' || saved === 'en') {
+        setLang(saved);
+        return;
+      }
+      var browser = (navigator.language || 'es').toLowerCase();
+      setLang(browser.startsWith('es') ? 'es' : 'en');
+    })();
+  </script>
+</body>
+</html>
